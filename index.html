@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Songe Mylandou — Portfolio BTS SIO SISR</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06142A;--panel:#0C2240;--line:#1D4F7C;--cy:#19B5F0;--gr:#39E75F;--tx:#E6F0FA;--so:#8FA9C6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--tx);font:400 16px/1.7 'IBM Plex Sans',sans-serif;background:radial-gradient(circle at 50% -10%,#10396a 0,transparent 55%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cg stroke='%2319B5F0' stroke-opacity='.16' fill='none'%3E%3Cpath d='M20 40L120 95L215 30M120 95L95 210L240 190M95 210L35 250M215 30L260 110'/%3E%3C/g%3E%3Cg fill='%2319B5F0' fill-opacity='.4'%3E%3Ccircle cx='20' cy='40' r='3'/%3E%3Ccircle cx='120' cy='95' r='4'/%3E%3Ccircle cx='215' cy='30' r='3'/%3E%3Ccircle cx='95' cy='210' r='4'/%3E%3Ccircle cx='240' cy='190' r='3'/%3E%3Ccircle cx='35' cy='250' r='3'/%3E%3Ccircle cx='260' cy='110' r='3'/%3E%3C/g%3E%3C/svg%3E"),var(--bg)}
+h1,h2,h3,nav,.btn{font-family:'Chakra Petch',sans-serif}.mono{font-family:'IBM Plex Mono',monospace}
+nav{position:sticky;top:0;z-index:9;display:flex;justify-content:space-between;align-items:center;background:rgba(4,14,30,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:0 22px;overflow-x:auto}
+nav b{color:#fff;white-space:nowrap;font-size:1rem}nav b i{color:var(--cy);font-style:normal}nav ul{display:flex;list-style:none;margin:0;padding:0}
+nav a{display:block;color:var(--so);text-decoration:none;font-size:.9rem;padding:15px 13px;white-space:nowrap;letter-spacing:.03em}nav a:hover,nav a.on{color:#fff;box-shadow:inset 0 -3px var(--gr)}
+section{max-width:1040px;margin:0 auto;padding:70px 22px 10px;position:relative}
+.cable{width:2px;height:60px;margin:0 auto;background:repeating-linear-gradient(var(--cy) 0 6px,transparent 6px 12px);animation:flow 1s linear infinite}
+@keyframes flow{to{background-position:0 12px}}
+h2{font-size:1.9rem;margin:0 0 8px;display:flex;align-items:center;gap:12px}h2 svg{width:34px;height:34px;flex:none}
+.sub{color:var(--so);max-width:64ch;margin:0 0 26px}
+.led{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--gr);box-shadow:0 0 8px var(--gr),0 0 2px #fff;animation:blink 2s infinite;flex:none}
+@keyframes blink{50%{opacity:.35;box-shadow:0 0 2px var(--gr)}}
+.card{position:relative;background:linear-gradient(160deg,#10305a,var(--panel));border:1px solid var(--line);border-radius:10px;padding:22px 22px 20px;transition:.25s}
+.card:hover{border-color:var(--cy);transform:translateY(-3px);box-shadow:0 8px 30px rgba(25,181,240,.18)}
+.card>.led{position:absolute;top:14px;right:14px}
+.card h3{margin:0 0 4px;font-size:1.12rem}.card p{margin:8px 0 0;color:#c4d6ea;font-size:.92rem}
+.k{font:500 .72rem 'IBM Plex Mono',monospace;color:var(--cy);display:block;margin-bottom:6px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.tag{display:inline-block;font:.72rem 'IBM Plex Mono';border:1px solid var(--line);color:var(--cy);border-radius:4px;padding:2px 8px;margin:10px 6px 0 0}
+.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:rgba(12,34,64,.8);border-radius:99px;padding:7px 16px;margin:5px;font-size:.9rem}
+.btn{display:block;width:260px;text-align:center;margin:18px auto 0;padding:12px 18px;color:#fff;background:linear-gradient(135deg,rgba(25,181,240,.55),rgba(25,181,240,.12));border:1px solid rgba(79,211,255,.45);border-radius:8px;font-weight:600;text-decoration:none;letter-spacing:.03em;backdrop-filter:blur(4px)}
+.btn:hover{background:linear-gradient(135deg,rgba(25,181,240,.8),rgba(25,181,240,.25));box-shadow:0 0 22px rgba(25,181,240,.4)}.btn.s{width:auto;margin:0;padding:7px 14px;font-size:.8rem;white-space:nowrap}
+.dl{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid rgba(29,79,124,.5)}.dl:last-child{border:0}.dl span{display:flex;gap:10px;align-items:center;font-size:.92rem}
+.btn.wide{width:min(400px,100%);overflow-wrap:anywhere}.btn.off{background:none;border:1px dashed var(--line);color:var(--so);margin:0}
+.ctr{text-align:center}
+#accueil{text-align:center;padding-top:60px}
+#accueil h1{font-size:clamp(2.2rem,7vw,4.2rem);line-height:1.05;margin:6px 0 16px;text-shadow:0 0 30px rgba(25,181,240,.5)}
+.net{width:min(560px,92%);margin:0 auto}
+.net .l{stroke:var(--cy);stroke-width:2;stroke-dasharray:8 6;animation:flow2 1s linear infinite}@keyframes flow2{to{stroke-dashoffset:-14}}
+.two{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;align-items:start}
+.tl{border-left:2px solid var(--line);margin:16px 0 0 5px;padding-left:22px;position:relative}
+.tl .led{position:absolute;left:-7px}
+.dip{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid rgba(29,79,124,.5)}.dip:last-child{border:0}.dip span{font-size:1.5rem}.dip small{display:block;color:var(--so)}
+ul.l{list-style:none;padding:0;margin:10px 0 0}ul.l li{display:flex;gap:11px;align-items:center;padding:5px 0;font-size:.93rem}
+.flow{display:flex;align-items:center;justify-content:center;gap:0;flex-wrap:wrap;margin:26px 0 6px}
+.nd{text-align:center;width:120px}.nd svg{width:64px;height:64px}.nd span{display:block;font:500 .78rem 'Chakra Petch';margin-top:4px}
+.ln{width:46px;height:2px;background:repeating-linear-gradient(90deg,var(--gr) 0 6px,transparent 6px 12px);animation:flow3 .8s linear infinite;box-shadow:0 0 8px var(--gr)}@keyframes flow3{to{background-position:12px 0}}
+footer{text-align:center;color:var(--so);padding:50px 20px;font-size:.85rem}
+@media(max-width:800px){.two{grid-template-columns:1fr}.ln{width:20px}.nd{width:90px}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="rt" viewBox="0 0 64 64"><ellipse cx="32" cy="38" rx="26" ry="14" fill="#0e3a66" stroke="#19B5F0" stroke-width="2"/><ellipse cx="32" cy="30" rx="26" ry="14" fill="#14507f" stroke="#19B5F0" stroke-width="2"/><path d="M20 30h24M32 22v16M24 25l16 10M40 25L24 35" stroke="#E6F0FA" stroke-width="2"/></symbol>
+<symbol id="pc" viewBox="0 0 64 64"><rect x="10" y="10" width="44" height="32" rx="3" fill="#14507f" stroke="#19B5F0" stroke-width="2"/><rect x="15" y="15" width="34" height="22" fill="#0a2a4f"/><path d="M24 54h16M32 42v12" stroke="#19B5F0" stroke-width="3"/></symbol>
+<symbol id="sv" viewBox="0 0 64 64"><rect x="14" y="6" width="36" height="52" rx="3" fill="#14507f" stroke="#19B5F0" stroke-width="2"/><path d="M20 16h24M20 28h24M20 40h24" stroke="#19B5F0" stroke-width="3"/><circle cx="44" cy="50" r="3" fill="#39E75F"/></symbol>
+<symbol id="cl" viewBox="0 0 64 64"><path d="M18 46a12 12 0 0 1 2-23 14 14 0 0 1 27 4 10 10 0 0 1-2 19z" fill="#14507f" stroke="#19B5F0" stroke-width="2"/></symbol>
+<symbol id="ml" viewBox="0 0 64 64"><rect x="8" y="16" width="48" height="34" rx="4" fill="#14507f" stroke="#19B5F0" stroke-width="2"/><path d="M8 20l24 18 24-18" fill="none" stroke="#E6F0FA" stroke-width="2"/></symbol>
+<symbol id="sw" viewBox="0 0 64 64"><rect x="6" y="22" width="52" height="22" rx="3" fill="#14507f" stroke="#19B5F0" stroke-width="2"/><path d="M14 33h8M28 33h8M42 33h8" stroke="#E6F0FA" stroke-width="3"/><circle cx="14" cy="40" r="2" fill="#39E75F"/><circle cx="28" cy="40" r="2" fill="#39E75F"/></symbol></defs></svg>
+<nav><b>Songe <i>Mylandou</i> <span class="mono" style="color:var(--so);font-weight:400">.pkt</span></b><ul>
+<li><a href="#accueil">Accueil</a></li><li><a href="#profil">Profil</a></li><li><a href="#bts">BTS SIO</a></li><li><a href="#projets">Projets</a></li><li><a href="#veille">Veille</a></li><li><a href="#ressources">Ressources</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+
+<section id="accueil">
+<div class="flow" style="margin:0 auto 10px;transform:scale(.8)"><div class="nd"><svg><use href="#pc"/></svg></div><div class="ln"></div><div class="nd"><svg><use href="#sw"/></svg></div><div class="ln"></div><div class="nd"><svg><use href="#rt"/></svg></div><div class="ln"></div><div class="nd"><svg><use href="#sv"/></svg></div><div class="ln"></div><div class="nd"><svg><use href="#cl"/></svg></div></div>
+<span class="mono" style="color:var(--cy);display:block">// portfolio professionnel</span>
+<h1 style="display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap"><svg style="width:.9em;height:.9em"><use href="#pc"/></svg>Songe Mylandou</h1>
+<span class="pill"><i class="led"></i>BTS SIO — option SISR</span><span class="pill"><i class="led"></i>Administration systèmes et réseaux</span><span class="pill"><i class="led"></i>Statut : Initial 2025–2027</span>
+</section>
+
+<div class="cable"></div>
+<section id="profil">
+<h2><svg><use href="#pc"/></svg>Profil</h2><br>
+<div class="two"><div>
+<div class="card"><i class="led"></i><h3>À propos de moi</h3><p>L'informatique me passionne, et j'ai une vraie attirance pour l'administration des systèmes et pour la data.</p><p>J'ai commencé par une Licence 1 en Administration Système, Web et Réseau à l'IUB, dans mon pays. Arrivée en France, j'ai poursuivi en BTS SIO : première année à ECOR, puis deuxième année à H3 Hitema en option SISR.</p><p>Mon premier contact avec le métier remonte à 2024, avec un stage d'immersion chez ITIS.</p></div>
+<h3 class="mono" style="color:var(--cy);font-size:.95rem;margin:30px 0 0">// EXPÉRIENCES PROFESSIONNELLES</h3>
+<div class="tl"><i class="led"></i><span class="k" style="margin-top:14px">Stage · 20 juin → 1er août 2026</span><h3>Technicienne support et développement numérique</h3><b style="color:var(--so)">HCRCE</b><p style="color:#c4d6ea;font-size:.92rem">Mise en place d'un CRM pour les adhérents, automatisation des inscriptions et des relances, création de sites SharePoint et d'équipes Teams, administration Microsoft 365 avec gestion des droits et conformité RGPD.</p></div>
+<div class="tl" style="margin-top:6px"><i class="led"></i><span class="k" style="margin-top:14px">Stage d'immersion · 2024</span><h3>Immersion dans l'informatique</h3><b style="color:var(--so)">ITIS</b><p style="color:#c4d6ea;font-size:.92rem">Configuration de postes de travail, installation de systèmes Linux, maintenance des outils informatiques, modélisation Merise et réalisation de sites web.</p></div>
+<div class="card" style="margin-top:30px"><i class="led"></i><h3>Mon école — H3 Hitema</h3><p>H3 Hitema fait partie du groupe H3 Campus, qui forme des étudiants depuis 1970. L'école est spécialisée dans les formations post-bac jusqu'à bac+5 dans le domaine des systèmes d'information.</p><p>Elle propose des BTS, des Bachelors et des titres de niveau bac+5, en alternance comme en initial, dans le développement, les systèmes, les réseaux et la cybersécurité.</p><a class="btn" href="https://www.h3hitema.fr" target="_blank" rel="noopener">Site officiel</a></div>
+</div>
+<div>
+<div class="card"><i class="led"></i><h3>Diplômes</h3><div class="dip"><span>🎓</span><div>BTS SIO SISR<small>H3 Hitema · 2025 → 2027</small></div></div><div class="dip"><span>💻</span><div>Licence 1 Admin. Système, Web et Réseau<small>IUB · première année</small></div></div><div class="dip"><span>🔬</span><div>Baccalauréat scientifique<small>Chaminade · 2024</small></div></div></div>
+<div class="card" style="margin-top:18px"><i class="led"></i><h3>Qualités</h3><span class="pill"><i class="led"></i>Esprit d'analyse</span><span class="pill"><i class="led"></i>Adaptation</span><span class="pill"><i class="led"></i>Autonomie</span><span class="pill"><i class="led"></i>Rigueur</span><span class="pill"><i class="led"></i>Travail d'équipe</span></div>
+</div></div></section>
+
+<div class="cable"></div>
+<section id="bts"><h2><svg><use href="#sw"/></svg>Le BTS SIO</h2>
+<div class="grid"><div class="card"><i class="led"></i><span class="k">// qu'est-ce que le BTS SIO ?</span><p style="margin-top:0">Le BTS Services Informatiques aux Organisations est un diplôme de deux ans qui prépare aux métiers du numérique en entreprise. Il permet d'entrer directement dans la vie active ou de poursuivre en bachelor. Deux options existent : SISR pour les infrastructures et les réseaux, et SLAM pour le développement d'applications.</p></div>
+<div class="card"><i class="led"></i><span class="k">// option SISR</span><p style="margin-top:0">SISR signifie Solutions d'Infrastructure, Systèmes et Réseaux. Cette option forme à la conception, à l'installation, à la maintenance et à la sécurisation des infrastructures informatiques : serveurs, réseaux, services et droits d'accès.</p><ul class="l"><li><i class="led"></i>Technicien systèmes et réseaux</li><li><i class="led"></i>Administrateur systèmes et réseaux</li><li><i class="led"></i>Technicien infrastructure</li><li><i class="led"></i>Support systèmes et réseaux</li></ul></div></div></section>
+
+<div class="cable"></div>
+<section id="projets"><h2><svg><use href="#sv"/></svg>Projets et réalisations</h2><p class="sub">Les projets menés pendant ma formation, et mon stage au HCRCE.</p>
+<div class="grid">
+<div class="card"><i class="led"></i><span class="k">École · 1ʳᵉ année</span><h3>SafeWalk</h3><p>Application destinée à sécuriser les trajets à pied. En équipe, j'étais responsable de la base de données : j'ai identifié les informations à stocker (utilisateurs, trajets, alertes), construit les tables et défini leurs liens pour que l'application puisse les exploiter.</p><span class="tag">Base de données</span><span class="tag">Travail d'équipe</span></div>
+<div class="card"><i class="led"></i><span class="k">École · 1ʳᵉ année</span><h3>Quiz interactif</h3><p>Création d'une application de quiz avec Python et PHP. Les questions s'affichent à l'écran, les réponses de l'utilisateur sont vérifiées et le score est calculé à la fin. Ce projet m'a permis de travailler la logique de programmation.</p><span class="tag">Python</span><span class="tag">PHP</span></div>
+<div class="card"><i class="led"></i><span class="k">École · 1ʳᵉ année</span><h3>Installation d'une machine virtuelle</h3><p>Installation et configuration d'une machine virtuelle pour disposer d'un environnement de test isolé de mon ordinateur. J'ai appris à créer la machine, à installer son système et à régler ses paramètres de base.</p><span class="tag">Virtualisation</span></div>
+<div class="card"><i class="led"></i><span class="k">École · 1ʳᵉ année</span><h3>Création de base de données</h3><p>Conception d'une base de données MySQL administrée avec phpMyAdmin. J'ai défini les tables, leurs champs et leurs relations, puis testé des requêtes pour insérer, modifier et consulter les données.</p><span class="tag">MySQL</span><span class="tag">phpMyAdmin</span></div>
+<div class="card"><i class="led"></i><span class="k">École · 1ʳᵉ année</span><h3>Segmentation réseau</h3><p>Création de VLAN pour séparer les flux du réseau par service, découpage en sous-réseaux et configuration du routage inter-VLAN. Le tout a été réalisé et testé sous Cisco Packet Tracer.</p><span class="tag">VLAN</span><span class="tag">Cisco Packet Tracer</span></div>
+<div class="card"><i class="led"></i><span class="k">École · 2ᵉ année</span><h3>Windows Server</h3><p>Installation d'un serveur Windows et mise en place des services DNS, DHCP et du routage. Le DHCP distribue automatiquement les adresses IP, le DNS traduit les noms en adresses, et le routage relie les réseaux entre eux.</p><span class="tag">DNS</span><span class="tag">DHCP</span><span class="tag">Routage</span></div>
+<div class="card"><i class="led"></i><span class="k">École · 2ᵉ année</span><h3>Debian</h3><p>Installation et configuration d'un serveur sous Debian, une distribution Linux très utilisée en entreprise. Ce projet m'a familiarisée avec la ligne de commande et l'administration d'un système Linux.</p><span class="tag">Debian</span><span class="tag">Linux</span></div>
+<div class="card"><i class="led"></i><span class="k">École · 2ᵉ année</span><h3>Active Directory</h3><p>Mise en place d'un annuaire Active Directory pour gérer les droits des utilisateurs. Les personnes sont rangées dans des groupes, et chaque groupe n'a accès qu'aux fichiers qui lui sont autorisés, ce qui renforce la sécurité des données.</p><span class="tag">Active Directory</span><span class="tag">Groupes</span><span class="tag">Droits d'accès</span></div>
+<div class="card" style="opacity:.6;border-style:dashed"><i class="led" style="background:#f5a524;box-shadow:0 0 8px #f5a524"></i><span class="k">Projet E6</span><h3>E6-1</h3><p>À venir.</p></div>
+<div class="card" style="opacity:.6;border-style:dashed"><i class="led" style="background:#f5a524;box-shadow:0 0 8px #f5a524"></i><span class="k">Projet E6</span><h3>E6-2</h3><p>À venir.</p></div></div>
+
+<h3 class="mono" style="color:var(--cy);margin:44px 0 16px">// STAGE 1 — HCRCE · 20 juin → 1er août 2026</h3>
+<div class="grid">
+<div class="card"><i class="led"></i><span class="k">Stage 1</span><h3>Microsoft 365</h3><p>J'ai créé et configuré 10 sites SharePoint pour organiser les différents groupes de l'association, puis déployé 10 équipes Microsoft Teams reliées à ces sites. J'ai aussi construit un CRM de 46 adhérents sur Microsoft Lists et automatisé les inscriptions et les relances avec Power Automate.</p></div>
+<div class="card"><i class="led"></i><span class="k">Stage 1</span><h3>Sécurité</h3><p>Je disposais des droits administrateur sur l'environnement Microsoft 365 de l'association. J'ai veillé à la sécurité des accès, au bon paramétrage des espaces de travail et à la conformité RGPD des envois d'emails faits aux adhérents.</p></div>
+<div class="card"><i class="led"></i><span class="k">Stage 1</span><h3>Gestion des droits utilisateurs</h3><p>J'ai attribué les accès site par site et équipe par équipe, selon le rôle de chaque personne. Chacun voit uniquement ce dont il a besoin, ce qui limite les erreurs et protège les informations sensibles de l'association.</p></div></div>
+<div class="card" style="margin-top:18px"><i class="led"></i><h3>Compétences SISR mobilisées</h3><span class="tag">Administration des systèmes</span><span class="tag">Gestion des droits et accès</span><span class="tag">Sécurisation</span><span class="tag">Support aux utilisateurs</span><span class="tag">Automatisation</span><span class="tag">Documentation</span></div>
+<h3 class="mono ctr" style="color:var(--cy);margin:40px 0 0">// LE CIRCUIT QUE J'AI CONSTRUIT</h3>
+<div class="flow"><div class="nd"><svg><use href="#pc"/></svg><span>Adhérent</span></div><div class="ln"></div><div class="nd"><svg><use href="#cl"/></svg><span>Inscription en ligne</span></div><div class="ln"></div><div class="nd"><svg><use href="#rt"/></svg><span>Automatisation</span></div><div class="ln"></div><div class="nd"><svg><use href="#sv"/></svg><span>Base des adhérents</span></div><div class="ln"></div><div class="nd"><svg><use href="#ml"/></svg><span>Email automatique</span></div></div>
+</section>
+
+<div class="cable"></div>
+<section id="veille"><h2><svg><use href="#cl"/></svg>Veille technologique et juridique</h2>
+<div class="card"><i class="led"></i><span class="k">// sujet : RGPD et CNIL</span>
+<p style="margin-top:0">Pour ma veille, j'ai choisi la protection des données personnelles. Le RGPD est le règlement européen qui fixe ce qu'une organisation a le droit de faire avec les données des personnes, et la CNIL est l'autorité française qui contrôle son application, conseille les professionnels et sanctionne en cas de manquement.</p>
+<p>Ce sujet est directement lié à mon stage : au HCRCE, je gérais une base de 46 adhérents, j'envoyais des emails automatiques et j'administrais les accès. Chaque actualité de la CNIL me permet donc de me demander ce qu'elle change pour ce que j'ai construit.</p>
+<p>Pour suivre l'actualité, j'utilise Feedly, qui rassemble au même endroit les flux de plusieurs sites, et Google Alertes, qui m'envoie un email dès qu'un nouvel article contient mes mots-clés. Chaque mois, je trie ce que je reçois, je résume l'essentiel avec mes mots et je note ce que cela change pour mon travail.</p></div>
+<div class="grid" style="margin-top:18px"><div><span class="k">// mots-clés Google Alertes</span><span class="tag">CNIL</span><span class="tag">RGPD</span><span class="tag">protection des données</span><span class="tag">cybersécurité</span><span class="tag">ANSSI</span></div>
+<div><span class="k">// sources suivies sur Feedly</span><ul class="l"><li><i class="led"></i>CNIL — actualités</li><li><i class="led"></i>CERT-FR — alertes et avis</li><li><i class="led"></i>Cybermalveillance.gouv.fr</li><li><i class="led"></i>IT-Connect</li></ul></div></div>
+<div class="tl" style="margin-top:30px"><i class="led"></i><span class="k" style="margin-top:14px">Fiche de veille · CNIL · 22 juillet 2026</span><h3>Pixels de suivi dans les emails</h3><p style="color:#c4d6ea">La CNIL a publié des questions-réponses et des webinaires sur sa recommandation concernant les pixels de suivi dans les courriels. Ce que ça change pour moi : vérifier, dans mes campagnes d'emails, comment le suivi des ouvertures est réglé.</p><a class="btn" style="margin:12px 0 0" href="https://www.cnil.fr/fr/actualite" target="_blank" rel="noopener">Source : CNIL</a></div></section>
+
+<div class="cable"></div>
+<section id="ressources"><h2><svg><use href="#sw"/></svg>Ressources</h2><p class="sub">Un document à télécharger pour chaque réalisation.</p>
+<div class="grid">
+<div class="card"><i class="led"></i><h3>Stages</h3><span class="k" style="margin-top:6px">Tous les stages · HCRCE et ITIS</span>
+<div class="dl"><span><i class="led"></i>Tableau de synthèse des compétences</span><a class="btn s" href="docs/tableau-synthese.pdf" download>Télécharger</a></div>
+<span class="k" style="margin-top:16px">Stage HCRCE · 20 juin → 1er août 2026</span>
+<div class="dl"><span><i class="led"></i>Rapport de stage — HCRCE</span><a class="btn s" href="docs/rapport-stage.pdf" download>Télécharger</a></div>
+<div class="dl"><span><i class="led"></i>Documentation du circuit — HCRCE</span><a class="btn s" href="docs/circuit-hcrce.pdf" download>Télécharger</a></div></div>
+<div class="card"><i class="led"></i><h3>E6</h3>
+<div class="dl"><span><i class="led" style="background:#f5a524;box-shadow:0 0 8px #f5a524"></i>Projet E6-1</span><span class="btn off s">Bientôt</span></div>
+<div class="dl"><span><i class="led" style="background:#f5a524;box-shadow:0 0 8px #f5a524"></i>Projet E6-2</span><span class="btn off s">Bientôt</span></div></div>
+<div class="card"><i class="led"></i><h3>Projets scolaires</h3>
+<div class="dl"><span><i class="led"></i>SafeWalk</span><a class="btn s" href="docs/safewalk.pdf" download>Télécharger</a></div>
+<div class="dl"><span><i class="led"></i>Base de données</span><a class="btn s" href="docs/base-de-donnees.pdf" download>Télécharger</a></div>
+<div class="dl"><span><i class="led"></i>Segmentation VLAN</span><a class="btn s" href="docs/vlan.pdf" download>Télécharger</a></div>
+<div class="dl"><span><i class="led"></i>Windows Server</span><a class="btn s" href="docs/windows-server.pdf" download>Télécharger</a></div>
+<div class="dl"><span><i class="led"></i>Debian</span><a class="btn s" href="docs/debian.pdf" download>Télécharger</a></div>
+<div class="dl"><span><i class="led"></i>Active Directory</span><a class="btn s" href="docs/active-directory.pdf" download>Télécharger</a></div></div>
+<div class="card"><i class="led"></i><h3>Veille</h3>
+<div class="dl"><span><i class="led"></i>Documentation RGPD / CNIL</span><a class="btn s" href="docs/veille-rgpd-cnil.pdf" download>Télécharger</a></div></div></div></section>
+
+<div class="cable"></div>
+<section id="contact" class="ctr"><h2 style="justify-content:center"><svg><use href="#ml"/></svg>Me contacter</h2><p class="sub" style="margin:0 auto 10px">Un message, un profil LinkedIn ou mon CV : choisissez.</p>
+<a class="btn wide" href="mailto:songemylandou242@outlook.com">songemylandou242@outlook.com</a><a class="btn wide" href="https://www.linkedin.com/in/songe-mylandou" target="_blank" rel="noopener">LinkedIn</a><a class="btn wide" href="CV_Songe_Mylandou.pdf" download>Télécharger mon CV</a></section>
+<footer>Songe Mylandou · BTS SIO SISR · H3 Hitema<br>On ne code bien que ce que l'on comprend.</footer>
+<script>const L=[...document.querySelectorAll('nav a')];document.querySelectorAll('section').forEach(s=>new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&L.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+s.id))),{rootMargin:'-40% 0px -55% 0px'}).observe(s))</script></body></html>
